@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assignment3.css">
+</head>
+<body>
+
+  <!-- 1. HEADER (Flexbox: logo + nav) -->
+  <header class="header">
+    <a href="#home" class="Mouli Mandal</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO (Flexbox: text left, image right) -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello">Hello, I'm</p>
+        <h1>Mouli Mandal</h1>
+        <h2 class="role">Full Stack Developer</h2>
+        <p>I build clean, responsive websites and enjoy turning ideas into working products.</p>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+      <div class="hero-image">
+             <img src="WhatsApp Image 2026-11-04 at 3.04.51 PM.jpeg" alt="My profile photo"> 
+      </div>
+    </section>
+
+    <!-- 3. ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text">
+        I am a B.Tech AIML student who loves web development. I am learning HTML, CSS and
+        JavaScript, and I enjoy building projects that look good on every screen size.
+        Outside of coding, I like exploring new tools and solving problems.
+      </p>
+    </section>
+
+    <!-- 4. SKILLS (Grid) -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <div class="grid">
+        <div class="card"><h3>HTML5</h3><p>Semantic, well-structured pages.</p></div>
+        <div class="card"><h3>CSS3</h3><p>Flexbox, Grid and animations.</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Arrays, loops and functions.</p></div>
+        <div class="card"><h3>Git &amp; GitHub</h3><p>Version control and sharing code.</p></div>
+        <div class="card"><h3>Python</h3><p>Basics for AI and ML work.</p></div>
+        <div class="card"><h3>Responsive Design</h3><p>Mobile-first layouts.</p></div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS (Grid) -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <div class="grid">
+        <div class="card"><h3>Personal Website</h3><p>A multi-page site built with HTML and CSS.</p></div>
+        <div class="card"><h3>JavaScript Quiz</h3><p>A console quiz game with score tracking.</p></div>
+        <div class="card"><h3>Responsive Portfolio</h3><p>This page, built with Flexbox and Grid.</p></div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <form class="form" action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="moulimandal0906@gmail.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 Mouli Mandal. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#home">Top</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>
